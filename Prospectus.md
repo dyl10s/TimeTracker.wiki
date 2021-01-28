@@ -21,7 +21,7 @@
 
 # Project Description
 ## Background
-This is all background information about the project.
+Despite its bad reputation, time tracking is gradually becoming more popular as the number of companies utilizing the software increases. The proper tool can improve productivity, team management, as well as quotes and estimates. The challenge lies in understanding exactly what software should be used and at what cost. In this case, there is a need for both flexibility and freedom to avoid the restriction of creativity. Unlike companies, most universities are non-profit, so in terms of student work, there is no money saved to deplete the costs of using such software on a large scale. Recent studies have shown that 87% of students could achieve better grades if they possessed greater organization and time management skills. For our capstone, we will be building a time tracking web application that is specifically designed to meet the needs of educational institutions, such as Grand Valley State University at little or no cost. 
 
 ## Description of Intended Features / Backlog
 * Student and faculty authentication
@@ -40,12 +40,16 @@ This is all background information about the project.
 * Allow a student to create an account after being given an invite link
 * Allow students to log time through a discord command
 * Allow students to authenticate through a discord command
-* Allow students to start / stop a timer through a discord command
+* Allow students to start/stop a timer through a discord command
 
 ## Anticipated Platform / Tooling
 For this project, the GVSU CIS 1 group will be using a C# Web Api as the backend and Angular with TypeScript, HTML, and SCSS for the frontend. The group will use Postgres as the database. For the Angular UI library, this group is going to be using Angular Nebular as the respective front end library. 
 
 # Relevant Ethical Principles
+
+**1.03** Be honest and trustworthy
+
+**2.04** Accept and provide appropriate professional review.
 
 **3.07** Strive to fully understand the specifications for software on which they work.
 
