@@ -14,6 +14,8 @@ In order to keep our project free from any external dependencies, we plan on not
 
 We have chosen to use Postgres as our database. This is a flexible open source SQL database that should allow us to easily store and retrieve the information for our project.
 
+[[/images/schema.png]]
+
 # Code Repository Organization
 
 Our repository will follow a basic release pipeline that consists of a development branch and a master branch. After each sprint is released, the development branch will be merged into the master branch. When a developer wants to make additions to the code base they will first create a new branch off of development and then once their changes are complete, create a pull request back to the development branch.
@@ -21,6 +23,8 @@ Our repository will follow a basic release pipeline that consists of a developme
 # System Organization
 
 Our system will be very similar to a typical web application. We will have a frontend website which the user will interact with. When the user performs any actions that require information from the database or updates information we will make an API call to our backend server. The backend will communicate with the database and then return any needed information to the frontend.
+
+[[/images/system-organization.png]]
 
 # Protocols
 
@@ -35,6 +39,9 @@ For development each person is planning on creating a local development environm
 # Mockups
 
 When users visit the NTime site they will be presented with the landing page, which will allow them to view details about the time tracker, such as features and integrations. Returning users will be provided the option to login to their existing accounts, and new users will be provided the option to sign up and create a new account. Newly created accounts will automatically be registered as faculty and given the ability to generate invite codes to distribute to their student users. Aside from invite codes, faculty accounts will also be able to create and manage student projects and like student accounts they can make use of the general time tracking features.
+
+[[/images/landing-page-mockup.png]]
+[[/images/signup-screen-mockup.png]]
 
 # Work Policies
 
