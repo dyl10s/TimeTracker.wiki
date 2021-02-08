@@ -36,6 +36,7 @@ For development each person is planning on creating a local development environm
 
 # Non-trivial Requirements
 
+Slack and Discord each have their own approach to handling integration, so integrating our web application with both will not be as simple as it seems. Slack has great capability in terms of integration especially for work related applications, whereas Discords capabilities might be a bit limited, but the app can perform impressive tasks with the help of its bots. To integrate our application with Slack we will be creating a slack app and to integrate with Discord we will be making use of Discords “bots”. These methods will allow users to access the NTime application internally by slash command.
 
 # Mockups
 
