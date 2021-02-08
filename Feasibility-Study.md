@@ -36,6 +36,7 @@ For development each person is planning on creating a local development environm
 
 # Non-trivial Requirements
 
+
 # Mockups
 
 When users visit the NTime site they will be presented with the landing page, which will allow them to view details about the time tracker, such as features and integrations. Returning users will be provided the option to login to their existing accounts, and new users will be provided the option to sign up and create a new account. Newly created accounts will automatically be registered as faculty and given the ability to generate invite codes to distribute to their student users. Aside from invite codes, faculty accounts will also be able to create and manage student projects and like student accounts they can make use of the general time tracking features.
