@@ -1,6 +1,6 @@
 # Overview
 
-NTime is a time tracking application to be used by students and faculty to track time spent on projects. Students will be able to log and manage their own time entries for the projects they work on, while faculty will be able to assign students to projects, view all of their students' time entries, and organize/ archive projects by semester. All users will have the ability to create and view custom reports of time entries in NTime. Though unlike faculty, students will only have access to their own time entries as well as the entries of their teammates. At this time, the project is only designed for internal use at GVSU, as the application will be deployed to GV servers and access will only be granted to Grand Valley students and faculty.
+NTime is a time tracking application to be used by students and faculty to track time spent on projects. Students will be able to log and manage their own time entries for the projects they work on, while faculty will be able to assign students to projects, view all of their students' time entries, and organize/archive projects by semester. All users will have the ability to create and view custom reports of time entries in NTime. Though unlike faculty, students will only have access to their own time entries as well as the entries of their teammates. Custom reports can involve viewing the time entries for a specific number of dates, the breakdown of how hours were spent, etc.  At this time, the project is only designed for internal use at GVSU, as the application will be deployed to GV servers and access will only be granted to Grand Valley students and faculty.
 
 # Languages
 
@@ -14,11 +14,13 @@ In order to keep our project free from any external dependencies, we plan on not
 
 We have chosen to use Postgres as our database. This is a flexible open source SQL database that should allow us to easily store and retrieve the information for our project.
 
+This is the schema we have planned out for our project's database:
+
 [[/Images/schema.png]]
 
 # Code Repository Organization
 
-Our repository will follow a basic release pipeline that consists of a development branch and a master branch. After each sprint is released, the development branch will be merged into the master branch. When a developer wants to make additions to the code base they will first create a new branch off of development and then once their changes are complete, create a pull request back to the development branch.
+Our repository will follow a basic release pipeline that consists of a development branch and a master branch. After each sprint is released, the development branch will be merged into the master branch. When a developer wants to make additions to the code base they will first create a new branch off of development and then once their changes are complete, create a pull request back to the development branch. Our repository is also set up to automatically update and redeploy our application to our development environment once a change is made to the development branch, which is discussed in more detail in the Development section.
 
 # System Organization
 
@@ -28,15 +30,17 @@ Our system will be very similar to a typical web application. We will have a fro
 
 # Protocols
 
-We will be using the standard http protocol for communication between the website and the API. The database and the API will communicate with the standard npgsql library which will handle all the communication.
+We will be using the standard HTTP protocol for communication between the website and the API. The database and the API will communicate with the standard npgsql library which will handle all the communication.
 
 # Development
 
-For development each person is planning on creating a local development environment on their own machines. This includes setting up the Postgres database and the frontend and backend servers, and having them all running at once. We will also have 2 additional environments that will be running our code: A production environment that will be hosted on the GVSU servers, and a development environment that will be hosted on AWS. When code is pushed to our development branch on Github, the code will be tested, compiled, and then automatically deployed to the development environment. The production environment will have to be manually deployed as the server is behind a VPN. However, deployment for production will only need to be a 1 line command that will pull down the latest production code and begin running it.
+For development each person is planning on creating a local development environment on their own machines. This includes setting up the Postgres database and the frontend and backend servers locally, and having them all running at once. We will also have 2 additional environments that will be running our code: A production environment that will be hosted on the GVSU servers, and a development environment that will be hosted on AWS. When code is pushed to our development branch on Github, the code will be tested, compiled, and then automatically deployed to the development environment. The production environment will have to be manually deployed as the server is behind a VPN. However, deployment for production will only need to be a 1 line command that will pull down the latest production code and begin running it.
 
 # Non-trivial Requirements
 
-Slack and Discord each have their own approach to handling integration, so integrating our web application with both will not be as simple as it seems. Slack has great capability in terms of integration especially for work related applications, whereas Discords capabilities might be a bit limited, but the app can perform impressive tasks with the help of its bots. To integrate our application with Slack we will be creating a slack app and to integrate with Discord we will be making use of Discords “bots”. These methods will allow users to access the NTime application internally by slash command.
+Slack and Discord each have their own approach to handling integration, so integrating our web application with both will not be as simple as it seems. Slack has great capability in terms of integration especially for work related applications, whereas Discords capabilities might be a bit limited, but the app can perform impressive tasks with the help of its bots. To integrate our application with Slack we will be creating a slack app and to integrate with Discord we will be making use of Discords “bots”. These methods will allow users to access the NTime application internally within Slack/Discord by slash command.
+
+Categorizing and archiving projects will also be an interesting challenge. We've decided that in order to implement this feature, we can let projects be tagged, which will attach additional information to a project. For example, if a professor wants to organize projects by semester/year, they can tag their projects with something like "Winter 2019". Tags will have their own table in our database, which will be linked back to the Project table. We will also allow projects to be archived by having an "ArchivedDate" column in the Project table in our database. This will be an optional field, and we can determine which projects are archived and which aren't by what entries in the Project table have a value in the ArchivedDate column.
 
 # Mockups
 
@@ -47,9 +51,11 @@ When users visit the NTime site they will be presented with the landing page, wh
 
 # Work Policies
 
-As mentioned earlier, when someone on the team wants to make changes to the codebase they are expected to first branch off of the development branch, make their changes, and then create a pull request to merge their branch back into the development branch. The development branch will then be merged back into the master branch at the end of each sprint.
+As mentioned earlier in the document, when someone on the team wants to make changes to the codebase they are expected to first branch off of the development branch, make their changes, and then create a pull request to merge their branch back into the development branch. One other person on the team must review the changes made in the pull request and then approve the request if everything looks good. The development branch will then be merged back into the master branch at the end of each sprint.
 
 Our team is using Zenhub to manage the development flow and divide work among team members. Issues can be added and then assigned out to team members in this manner. Also, there are no current explicitly designated roles within our team. However, each individual member's area of expertise will be taken into account when determining who will work on what part of the project, and what issues will be assigned for each sprint.
+
+Our team will continue to hold scheduled voice chat meetings twice a week. This will help make sure that everyone is on the same page as we're working, and that we all have opportunities to bring up any issues, changes, or integration concerns that come up during the sprint. This will also mean that we won't have to rely exclusively on asynchronous text chat through Discord, which is useful since notifications can easily be missed, and scheduled meetings ensure that everyone on the team is present for whatever needs to be brought up.
 
 # Testing
 
