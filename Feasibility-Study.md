@@ -42,6 +42,20 @@ Slack and Discord each have their own approach to handling integration, so integ
 
 Categorizing and archiving projects will also be an interesting challenge. We've decided that in order to implement this feature, we can let projects be tagged, which will attach additional information to a project. For example, if a professor wants to organize projects by semester/year, they can tag their projects with something like "Winter 2019". Tags will have their own table in our database, which will be linked back to the Project table. We will also allow projects to be archived by having an "ArchivedDate" column in the Project table in our database. This will be an optional field, and we can determine which projects are archived and which aren't by what entries in the Project table have a value in the ArchivedDate column.
 
+# Prototyping
+
+Dylan and Adam are the most experienced with both the frontend and backend of the systems. Dylan created a simple backend with C# that connected to a database and returned information. Adam worked on creating a simple frontend with the Nebular UI framework that was able to retrieve information from the backend. All members of the team were able to get both the frontend, backend, and database up and running on their local machines. The respective GitHub actions were also created that allow each pull request to be tested and merged into the development and master brach then automatically packaged. In the case of the development branch the code is also automatically deployed. We were able to get our development server on AWS running an instance of our proof of concept application as well as deploying the application to our production environment. 
+
+Our 2 instances are accessible by our temporary domain listed below:
+
+* http://dev.timetrack.ml/ (Development)
+* http://timetrack.ml/ (Production, only accessible on GVSU's network or with the VPN)
+
+Both instances are using docker containers with are hosted in a public container repository: 
+
+* https://hub.docker.com/repository/docker/strohscd/timetracker-frontend (Angular and NGINX)
+* https://hub.docker.com/repository/docker/strohscd/timetracker-api (Postgres and C# API)
+
 # Mockups
 
 When users visit the NTime site they will be presented with the landing page, which will allow them to view details about the time tracker, such as features and integrations. Returning users will be provided the option to login to their existing accounts, and new users will be provided the option to sign up and create a new account. Newly created accounts will automatically be registered as faculty and given the ability to generate invite codes to distribute to their student users. Aside from invite codes, faculty accounts will also be able to create and manage student projects and like student accounts they can make use of the general time tracking features.
