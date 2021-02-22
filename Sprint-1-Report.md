@@ -1,7 +1,7 @@
 Prepared by: Dylan Strohschein, Adam Chlebek, Justin Walter, Tonae Patterson
 
 # Intended Progress:
-Dylan Strohschein
+# Dylan Strohschein
 Dylan's main focus for sprint 1 was setting up the database (69730f3) and creating the necessary API calls for authentication to work properly (530eb73). Dylan also worked on the project creation aspect of the project from both a frontend and backend perspective.
  
 ## Adam Chlebek
