@@ -53,7 +53,7 @@ As the project continues to progress, more of the stories are becoming about imp
 Tonae will be updating any remaining design issues this sprint, as well as completing her assigned issues. She believes the final product of this project will be great as things are really coming together, and also expects this sprint to go a lot smoother than the last as she is no longer behind in her work in other areas.
 
 # Burn Down Chart:
-[[/Images/sprint3-burndown.png]]
+[[/Images/sprint3-burndown.PNG]]
 
 # Teamwork Reflections:
 ## Dylan Strohschein
