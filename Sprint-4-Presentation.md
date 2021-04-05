@@ -1,1 +1,1 @@
-[Sprint 4 Presentation](https://docs.google.com/presentation/d/1QTL6qW3y8fkHXk3lXVd6gdoSaBtkVZwJtHoynQ8dh7Q/edit#slide=id.gc4ec6b3da0_0_117)
+[Sprint 4 Presentation](https://docs.google.com/presentation/d/1QTL6qW3y8fkHXk3lXVd6gdoSaBtkVZwJtHoynQ8dh7Q)
