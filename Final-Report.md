@@ -20,12 +20,12 @@ The front end was developed with Angular using a UI library called Nebular. Angu
 ## Backend
 The backend was developed using .Net Core 5. This at the time is the latest version of .net core and is able to run cross platform on any server that we wanted. We used the Web API configuration built in to .Net Core allowing us to easily create a scalable and reliable REST API. In order to communicate with the database we used Entity Framework Core. An ORM that allows us to easily communicate with a SQL database without the need for writing any SQL. One of the most powerful parts about Entity Framework is the ability to create the database from our C# classes. After planning out how we wanted the database to look and creating the C# objects, Entity Framework took care of all the keys and constraints required to make a performant data structure. The backend infrastructure also has a plethora of tests with each public endpoint having at least one test. One of the great additional features that come in the box with .Net Core 5 is Swagger UI. Swagger UI is an easy way to test and interact with the backend endpoints and makes it very easy for a frontend developer to see the available API calls.
 
-[[/Image/swagger.png]]
+[[/Images/swagger.png]]
 
 ## Database
 The database used to develop NTime is Postgres. Postgres was selected because of its growing popularity and the fact that it is compatible with all modern operating systems. As mentioned in the Backend section the database could be scaffolded completely from the C# objects. 
 
-[[/Image/database.png]]
+[[/Images/database.png]]
 
 ## Discord Bot
 The Discord bot was also written in C#. This allowed for lots of code to be shared between both the API and the Discord bot. The team used a framework called Discord.Net that allowed for the discord integration to be very easy. The discord bot also interfaced directly with the database similarly to the API using Entity Framework. This overall made development very straightforward as the Discord Development was almost identical to the Web API development other than how the data was returned back to the user.
