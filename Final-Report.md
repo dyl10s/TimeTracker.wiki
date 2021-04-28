@@ -15,17 +15,17 @@ The initial problem we set out to solve was to create a time tracking system, ta
 ## Frontend
 The front end was developed with Angular using a UI library called Nebular. Angular allows us to easily break down the application into components that allows sharable code throughout the application. Along with Angular, the UI library Nebular, allowed rapid development of a solution for time tracking that guaranteed that the team didn't have to worry about creating custom components like date pickers, or data grids. Nebular also easily allows for easy theming of applications. NTime was able to establish a dark blue theme as the primary color scheme allowing the application to look different and unique compared to other applications made with Nebular. One of the additional features we get when using Angular is the ability to have almost no load time between pages. All of the code the application needs to render out the individual static content pages is loaded at run time. For dynamic content the frontend makes calls to the backend API server to retrieve the data to be displayed to the user. This is done asynchronously allowing the application to not hang up at all when loading in data. The decision was also made to use TypeScript instead of JavaScript for the type safety and compile time errors that overall made the frontend much more reliable without needing to write a ton of tests.
 
-[img here]
+[[/Images/frontend.png]]
 
 ## Backend
 The backend was developed using .Net Core 5. This at the time is the latest version of .net core and is able to run cross platform on any server that we wanted. We used the Web API configuration built in to .Net Core allowing us to easily create a scalable and reliable REST API. In order to communicate with the database we used Entity Framework Core. An ORM that allows us to easily communicate with a SQL database without the need for writing any SQL. One of the most powerful parts about Entity Framework is the ability to create the database from our C# classes. After planning out how we wanted the database to look and creating the C# objects, Entity Framework took care of all the keys and constraints required to make a performant data structure. The backend infrastructure also has a plethora of tests with each public endpoint having at least one test. One of the great additional features that come in the box with .Net Core 5 is Swagger UI. Swagger UI is an easy way to test and interact with the backend endpoints and makes it very easy for a frontend developer to see the available API calls.
 
-[img here]
+[[/Image/swagger.png]]
 
 ## Database
 The database used to develop NTime is Postgres. Postgres was selected because of its growing popularity and the fact that it is compatible with all modern operating systems. As mentioned in the Backend section the database could be scaffolded completely from the C# objects. 
 
-[img here]
+[[/Image/database.png]]
 
 ## Discord Bot
 The Discord bot was also written in C#. This allowed for lots of code to be shared between both the API and the Discord bot. The team used a framework called Discord.Net that allowed for the discord integration to be very easy. The discord bot also interfaced directly with the database similarly to the API using Entity Framework. This overall made development very straightforward as the Discord Development was almost identical to the Web API development other than how the data was returned back to the user.
